@@ -2,7 +2,7 @@
 
 Static article site for Cat Bot (Discord). Plain HTML, no build step, no JavaScript.
 
-Site URL once GitHub Pages is enabled: <https://milenakos.github.io/cat-bot-seo/>
+Live at <https://blog.catbot.wiki/> (GitHub Pages, custom domain via `CNAME`).
 
 ## Structure
 
@@ -29,7 +29,8 @@ Every article lives in its own folder with an `index.html`, so its URL has no
    the `og:*` tags, the visible `<h1>`, and the JSON-LD block.
 3. Keep one `<h1>`, use `<h2>` for sections, and give each section a stable `id`
    that the table of contents links to.
-4. Link back to `../../` and to at least one other article.
+4. Link back to `../` and to at least one other article, including a
+   &ldquo;Keep reading&rdquo; list at the end of the page.
 5. Add the URL to `sitemap.xml` and to the list in `index.html`.
 6. Include the Cat Bot invite link once in the body and once in the CTA block:
    `https://top.gg/bot/966695034340663367`.
@@ -48,17 +49,16 @@ Every article lives in its own folder with an `index.html`, so its URL has no
 ## Base URL
 
 Assets are linked relatively and work at any path. Absolute URLs (canonical,
-Open Graph, JSON-LD, sitemap, robots) are hardcoded for the GitHub Pages project
-URL. If the site moves to a custom domain, replace
-`https://milenakos.github.io/cat-bot-seo` everywhere:
+Open Graph, JSON-LD, sitemap, robots) point at `https://blog.catbot.wiki`. If the
+domain changes, replace it everywhere:
 
 ```sh
-grep -rl 'milenakos.github.io/cat-bot-seo' . | xargs sed -i 's|https://milenakos.github.io/cat-bot-seo|https://your-domain.example|g'
+grep -rl 'blog.catbot.wiki' . --exclude-dir=.git \
+  | xargs sed -i 's|https://blog.catbot.wiki|https://your-domain.example|g'
 ```
 
 ## Publishing
 
-The repository must be public (or on a plan that serves Pages from private
-repositories). Then GitHub Pages must be enabled for the repository: **Settings → Pages → Source:
-Deploy from a branch → `main` / root**. Every push to `main` then publishes
-within a minute.
+GitHub Pages serves the repository root of `main`. `CNAME` holds
+`blog.catbot.wiki`. Every push to `main` publishes within a minute, so check the
+live page after pushing.

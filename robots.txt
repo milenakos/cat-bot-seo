@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://milenakos.github.io/cat-bot-seo/sitemap.xml
+Sitemap: https://blog.catbot.wiki/sitemap.xml

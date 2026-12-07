@@ -1,0 +1,237 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>What Are Discord Bots? A Plain-English Guide</title>
+  <meta name="description" content="Discord bots are automated accounts that add features to a server. What they do, how they work, what they can see, and how to tell a good bot from a risky one.">
+  <link rel="canonical" href="https://blog.catbot.wiki/what-are-discord-bots/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#b8460f">
+  <link rel="icon" href="../assets/img/catbot-icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Cat Bot Blog">
+  <meta property="og:title" content="What Are Discord Bots? A Plain-English Guide">
+  <meta property="og:description" content="Automated accounts that add features to a server: what bots do, how they work, and what to check before you add one.">
+  <meta property="og:url" content="https://blog.catbot.wiki/what-are-discord-bots/">
+  <meta property="og:image" content="https://blog.catbot.wiki/assets/img/catbot-icon.png">
+  <meta property="og:image:alt" content="Cat Bot logo">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="What Are Discord Bots? A Plain-English Guide">
+  <meta name="twitter:description" content="What bots do, how they work, what they can see, and how to spot a risky one.">
+  <meta name="twitter:image" content="https://blog.catbot.wiki/assets/img/catbot-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://blog.catbot.wiki/what-are-discord-bots/#article",
+        "headline": "What Are Discord Bots? A Plain-English Guide",
+        "description": "Discord bots are automated accounts that add features to a server. What they do, how they work, what they can see, and how to tell a good bot from a risky one.",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "inLanguage": "en",
+        "image": "https://blog.catbot.wiki/assets/img/catbot-icon.png",
+        "author": { "@type": "Person", "name": "Lia Milenakos", "url": "https://catbot.wiki/" },
+        "publisher": { "@type": "Organization", "name": "Cat Bot Blog", "url": "https://blog.catbot.wiki/" },
+        "mainEntityOfPage": "https://blog.catbot.wiki/what-are-discord-bots/",
+        "about": [ { "@type": "Thing", "name": "Discord" }, { "@type": "Thing", "name": "Chatbot" } ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://blog.catbot.wiki/" },
+          { "@type": "ListItem", "position": 2, "name": "What Are Discord Bots?", "item": "https://blog.catbot.wiki/what-are-discord-bots/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Are Discord bots free?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Most are free to add. Many popular bots sell cosmetic perks, extra features, or server-wide upgrades, and a few require payment for core features. The bot's listing or website usually states which parts cost money before you invite it." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can Discord bots read my messages?",
+            "acceptedAnswer": { "@type": "Answer", "text": "A bot can only read the channels it has been given access to, and only if it has the Read Message History permission. A well-built bot requests the narrowest permissions it needs. Administrator grants everything at once, which is why it is worth avoiding unless you trust the bot completely." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I make my own Discord bot?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Yes. You create an application in the Discord Developer Portal, write code against the Discord API using a library such as discord.js or discord.py, and host it on a computer or server that stays online. A simple bot that replies to one command takes an afternoon; a polished one takes much longer." }
+          },
+          {
+            "@type": "Question",
+            "name": "Why does a bot show as offline?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Offline almost always means the bot's own servers are down or restarting, not that something is wrong with your server. Check the bot's status page or support server before removing and re-adding it." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <img src="../assets/img/catbot-icon.png" alt="" width="32" height="32">
+        Cat Bot Blog
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../">Articles</a>
+        <a href="https://catbot.wiki/" rel="noopener">Wiki</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Home</a></li>
+        <li aria-current="page">What are Discord bots?</li>
+      </ol>
+    </nav>
+
+    <article>
+      <header>
+        <h1>What Are Discord Bots?</h1>
+        <p class="lede">A Discord bot is an automated member of your server: a program that reads events, sends messages, and runs commands so people do not have to do it by hand. Here is what that means in practice, and what to check before you add one.</p>
+        <div class="byline">
+          <span>By <a href="https://catbot.wiki/" rel="noopener">Lia Milenakos</a></span>
+          <time datetime="2026-12-07">Published December 7, 2026</time>
+          <span>6 minute read</span>
+        </div>
+      </header>
+
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#short-answer">The short answer</a></li>
+          <li><a href="#what-they-do">What bots actually do</a></li>
+          <li><a href="#how-they-work">How a bot works</a></li>
+          <li><a href="#permissions">What a bot can see and do</a></li>
+          <li><a href="#safe">Are Discord bots safe?</a></li>
+          <li><a href="#apps">Bots, apps, and webhooks</a></li>
+          <li><a href="#need-one">Do you need one?</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="short-answer">The short answer</h2>
+      <p>A bot is a normal Discord account that is flagged as automated and driven by software instead of a person. It joins a server the same way a person does, appears in the member list with a <strong>BOT</strong> tag, and reacts to things that happen in the server: a message, a button press, a new member joining, a scheduled time.</p>
+      <p>Because it is software, it can do repetitive things perfectly and instantly: greet every new member, delete invite spam, keep a leaderboard of who has posted most, or drop a cat into a channel every few minutes.</p>
+
+      <h2 id="what-they-do">What bots actually do</h2>
+      <p>Almost every bot falls into one of a few jobs:</p>
+      <ul>
+        <li><strong>Moderation.</strong> Automatically delete spam and slurs, warn or timeout members, log who deleted what, and keep an audit trail.</li>
+        <li><strong>Community and games.</strong> Economy systems, collectibles, trivia, leaderboards, and small games that give people a reason to check in.</li>
+        <li><strong>Leveling.</strong> Award XP for messages or voice time and unlock roles as members participate.</li>
+        <li><strong>Support tickets.</strong> Let members open a private channel with staff instead of DMing a moderator.</li>
+        <li><strong>Utility.</strong> Reminders, feeds from YouTube or RSS, reaction roles, translations, and welcome messages.</li>
+        <li><strong>Music.</strong> Play audio in a voice channel, though many of the old music bots shut down when YouTube blocked their streaming.</li>
+      </ul>
+      <p>Plenty of bots bundle several of these, which is convenient until two bots fight over the same job. A server rarely needs more than one moderation bot.</p>
+
+      <h2 id="how-they-work">How a bot works</h2>
+      <p>Behind every bot is a developer, a piece of software, and a computer that keeps it running:</p>
+      <ol>
+        <li>The developer registers an application in the <a href="https://discord.com/developers/applications" rel="noopener">Discord Developer Portal</a> and gets a client ID and token.</li>
+        <li>Their code connects to the Discord API and listens for events in every server the bot has joined.</li>
+        <li>When someone runs a command, Discord sends that event to the bot, the bot decides what to do, and it sends a message back.</li>
+        <li>You add the bot through an invite link, which asks you to approve a set of permissions.</li>
+      </ol>
+      <p>This is why bots go offline. The bot does not live in your server; it lives on the developer's hosting. If that host has an outage, every server using the bot sees it go offline at once.</p>
+
+      <h2 id="permissions">What a bot can see and do</h2>
+      <p>Permissions are the whole safety story. A bot can only do what its role allows, and only in channels it can see:</p>
+      <ul>
+        <li><strong>Read messages</strong> lets it see channel content. Without it, a bot only receives the commands addressed to it.</li>
+        <li><strong>Send messages and embed links</strong> is what most bots actually need to work.</li>
+        <li><strong>Manage messages</strong> lets it delete other people's messages, which moderation bots need.</li>
+        <li><strong>Manage roles</strong> lets it hand out roles, which leveling and reaction-role bots need. It is powerful, because a bot with a high role can grant that role to anyone.</li>
+        <li><strong>Administrator</strong> bypasses every permission check. Very few bots genuinely need it.</li>
+      </ul>
+      <p>When you invite a bot, Discord shows exactly what it is asking for. Read that list. If a cat-collecting game asks for Administrator or Manage Server, that is a reason to stop and check the listing.</p>
+
+      <h2 id="safe">Are Discord bots safe?</h2>
+      <p>The large majority are, but &ldquo;safe&rdquo; is not automatic. A bot is code written by a stranger with access to your server. Sensible habits:</p>
+      <ul>
+        <li><strong>Invite from the official listing or website.</strong> Lookalike listings are common. A clone with the same name and avatar can be a different application entirely, so check the client ID on the invite screen or the exact listing you came from.</li>
+        <li><strong>Grant the minimum.</strong> Give it the permissions its setup instructions name, not Administrator &ldquo;to be safe&rdquo;.</li>
+        <li><strong>Keep dangerous tools with people you trust.</strong> Anyone who can add a bot can hand your server's data to it.</li>
+        <li><strong>Remove what you stop using.</strong> An unused bot with broad permissions is pure risk.</li>
+        <li><strong>Check the reviews and the support server.</strong> A bot with no reviews, no website, and no support channel is a gamble.</li>
+      </ul>
+      <p>If a server is large enough to matter, enable 2FA requirement for moderation actions in Server Settings. It does not stop every bad bot, but it raises the cost of an account takeover.</p>
+
+      <h2 id="apps">Bots, apps, and webhooks</h2>
+      <p>Discord has widened the vocabulary in the last few years. The lines are blurry but useful:</p>
+      <ul>
+        <li><strong>Bots</strong> are the classic version: a member with a BOT tag that responds in channels.</li>
+        <li><strong>Apps</strong> is Discord's newer name for the same applications. Their commands appear when you type <code>/</code>, and some can be installed to your account and used in any server or DM.</li>
+        <li><strong>Webhooks</strong> are one-way message pipes. They post into a channel without being a member, which is why feeds and alerts often use them.</li>
+      </ul>
+      <p>Practically, &ldquo;add a bot&rdquo; and &ldquo;add an app&rdquo; now mean the same thing: authorise an application to act in your server.</p>
+
+      <h2 id="need-one">Do you need one?</h2>
+      <p>Not every server does. If you have ten friends and one channel, a bot will not fix anything. Bots earn their place when they remove a real chore or create a real habit:</p>
+      <ul>
+        <li>You are deleting spam by hand &rarr; moderation bot.</li>
+        <li>New members arrive and nobody notices &rarr; welcome message and reaction roles.</li>
+        <li>The server goes quiet between conversations &rarr; a game with a daily loop, like <a href="https://top.gg/bot/966695034340663367" rel="noopener">Cat Bot</a>.</li>
+        <li>People keep DMing staff for help &rarr; a ticket bot.</li>
+      </ul>
+      <p>Start with one, live with it for a week, and only then add the next. A server with four bots doing four jobs feels organised; a server with twelve bots announcing themselves feels like a notification machine.</p>
+
+      <div class="cta">
+        <h2>See what a game bot adds</h2>
+        <p>Cat Bot is a free cat-collecting game for Discord: a cat appears every few minutes, the first person to type &ldquo;cat&rdquo; catches it, and the collection grows from there.</p>
+        <p><a class="button" href="https://top.gg/bot/966695034340663367" rel="noopener">Add Cat Bot to your server</a></p>
+      </div>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Are Discord bots free?</h3>
+        <p>Most are free to add. Many popular bots sell cosmetic perks, extra features, or server-wide upgrades, and a few require payment for core features. The bot's listing or website usually states which parts cost money before you invite it.</p>
+
+        <h3>Can Discord bots read my messages?</h3>
+        <p>A bot can only read the channels it has been given access to, and only if it has the Read Message History permission. A well-built bot requests the narrowest permissions it needs. Administrator grants everything at once, which is why it is worth avoiding unless you trust the bot completely.</p>
+
+        <h3>Can I make my own Discord bot?</h3>
+        <p>Yes. You create an application in the Discord Developer Portal, write code against the Discord API using a library such as discord.js or discord.py, and host it on a computer or server that stays online. A simple bot that replies to one command takes an afternoon; a polished one takes much longer.</p>
+
+        <h3>Why does a bot show as offline?</h3>
+        <p>Offline almost always means the bot's own servers are down or restarting, not that something is wrong with your server. Check the bot's status page or support server before removing and re-adding it.</p>
+      </div>
+
+      <aside class="cta">
+        <h2>Keep reading</h2>
+        <ul>
+          <li><a href="../how-to-invite-a-discord-bot/">How to invite a Discord bot (and fix it when it will not join)</a></li>
+          <li><a href="../which-discord-bots-should-you-have/">Which bots should you have in your server?</a></li>
+          <li><a href="../how-to-make-your-discord-server-more-active/">How to make your Discord server more active</a></li>
+        </ul>
+      </aside>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Cat Bot Blog</strong> &mdash; guides for running a livelier Discord community.</p>
+      <p><a href="https://catbot.wiki/">Documentation</a> &middot; <a href="https://top.gg/bot/966695034340663367" rel="noopener">Invite Cat Bot</a></p>
+    </div>
+  </footer>
+</body>
+</html>

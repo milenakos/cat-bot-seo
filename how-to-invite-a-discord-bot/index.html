@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>How to Invite a Discord Bot to Your Server (2026)</title>
+  <meta name="description" content="The exact steps to add a Discord bot to your server, which permissions to grant, and fixes for the most common &quot;bot will not join&quot; errors.">
+  <link rel="canonical" href="https://blog.catbot.wiki/how-to-invite-a-discord-bot/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#b8460f">
+  <link rel="icon" href="../assets/img/catbot-icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Cat Bot Blog">
+  <meta property="og:title" content="How to Invite a Discord Bot to Your Server (2026)">
+  <meta property="og:description" content="The exact steps to add a Discord bot, which permissions to grant, and fixes for common invite errors.">
+  <meta property="og:url" content="https://blog.catbot.wiki/how-to-invite-a-discord-bot/">
+  <meta property="og:image" content="https://blog.catbot.wiki/assets/img/add-app-button.png">
+  <meta property="og:image:alt" content="The Add App button on a Discord bot profile">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="How to Invite a Discord Bot to Your Server (2026)">
+  <meta name="twitter:description" content="Step by step, plus the permissions worth checking and the errors you will hit.">
+  <meta name="twitter:image" content="https://blog.catbot.wiki/assets/img/add-app-button.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://blog.catbot.wiki/how-to-invite-a-discord-bot/#article",
+        "headline": "How to Invite a Discord Bot to Your Server (2026)",
+        "description": "The exact steps to add a Discord bot to your server, which permissions to grant, and fixes for the most common bot invite errors.",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "inLanguage": "en",
+        "image": "https://blog.catbot.wiki/assets/img/add-app-button.png",
+        "author": { "@type": "Person", "name": "Lia Milenakos", "url": "https://catbot.wiki/" },
+        "publisher": { "@type": "Organization", "name": "Cat Bot Blog", "url": "https://blog.catbot.wiki/" },
+        "mainEntityOfPage": "https://blog.catbot.wiki/how-to-invite-a-discord-bot/",
+        "about": [ { "@type": "Thing", "name": "Discord" } ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://blog.catbot.wiki/" },
+          { "@type": "ListItem", "position": 2, "name": "How to Invite a Discord Bot", "item": "https://blog.catbot.wiki/how-to-invite-a-discord-bot/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Why can't I add a bot to a Discord server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "The most common causes are missing Manage Server permission, two-factor authentication being required on the server while your account has none enabled, or an invite link that has expired. Check that you have Manage Server, turn on 2FA for your Discord account, and use a fresh invite link from the bot's official listing." }
+          },
+          {
+            "@type": "Question",
+            "name": "Does a Discord bot need administrator permission?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Almost never. Administrator gives a bot every permission at once, including the ability to delete channels and roles. Most bots work with a short list such as Send Messages, Embed Links, Read Message History, and Manage Messages. Grant those and nothing more." }
+          },
+          {
+            "@type": "Question",
+            "name": "How do I remove a bot from my server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Open Server Settings, go to Integrations, find the bot in the list, and choose Remove or Kick. You can also right-click the bot in the member list and kick it. Removing it deletes its data only if the bot chooses to; many keep their stored data for a while." }
+          },
+          {
+            "@type": "Question",
+            "name": "Can I add a bot to a server I do not own?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Only if you have the Manage Server permission on that server, or the owner gives it to you. Discord will not let an ordinary member add applications, by design." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <img src="../assets/img/catbot-icon.png" alt="" width="32" height="32">
+        Cat Bot Blog
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../">Articles</a>
+        <a href="https://catbot.wiki/" rel="noopener">Wiki</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Home</a></li>
+        <li aria-current="page">How to invite a bot</li>
+      </ol>
+    </nav>
+
+    <article>
+      <header>
+        <h1>How to Invite a Discord Bot to Your Server</h1>
+        <p class="lede">Adding a bot takes about thirty seconds once you have the right link and the right permission. Most failures happen before that: a lookalike listing, a missing permission, or a server that requires two-factor authentication.</p>
+        <div class="byline">
+          <span>By <a href="https://catbot.wiki/" rel="noopener">Lia Milenakos</a></span>
+          <time datetime="2026-12-07">Published December 7, 2026</time>
+          <span>6 minute read</span>
+        </div>
+      </header>
+
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#before">Before you start</a></li>
+          <li><a href="#official">Find the official bot</a></li>
+          <li><a href="#steps">The invite, step by step</a></li>
+          <li><a href="#permissions">Which permissions to grant</a></li>
+          <li><a href="#after">After it joins</a></li>
+          <li><a href="#troubleshooting">When it will not join</a></li>
+          <li><a href="#removing">Removing a bot safely</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="before">Before you start</h2>
+      <p>Two things decide whether the invite works at all:</p>
+      <ul>
+        <li><strong>You need Manage Server on the server.</strong> It is a server permission, not a role name, so ask the owner to grant it if the invite screen says you are not allowed.</li>
+        <li><strong>Your account may need two-factor authentication.</strong> If the server requires 2FA for moderation, Discord blocks bot management until you enable 2FA in User Settings &rarr; My Account.</li>
+      </ul>
+      <p>You can add a bot from the desktop app, the browser, or a phone. The screens differ slightly; the flow is the same.</p>
+
+      <h2 id="official">Find the official bot</h2>
+      <p>Anyone can register an application with any name and avatar, so lookalikes are common. Two cat-collecting bots with almost identical names can be completely unrelated projects. Before you click Add, confirm you are on the real one:</p>
+      <ul>
+        <li>Start from a source you trust: the bot's own website, its support server, or a large directory like <a href="https://top.gg/" rel="noopener">top.gg</a>.</li>
+        <li>Check the reviews and the listed server count; an established bot has both.</li>
+        <li>On the authorise screen, look at the application name and permissions. If a game asks for Administrator, close the tab.</li>
+      </ul>
+      <p>Discord's own App Directory is the safest starting point, because applications there are reviewed before listing.</p>
+
+      <h2 id="steps">The invite, step by step</h2>
+      <ol>
+        <li><strong>Click Add to Server</strong> on the listing, or use the bot's invite link. Some bots also offer an <code>/invite</code> command or a profile button; on the bot's Discord profile, press <strong>Add App</strong>.</li>
+        <li><strong>Pick the server.</strong> Discord shows a dropdown of servers where you have Manage Server. If yours is missing, you lack the permission or have not enabled 2FA.</li>
+        <li><strong>Review the permissions.</strong> Discord lists exactly what the bot is asking for, and whether it wants to be added as a member or as a user app. Read it once; it is the only real security check in the flow.</li>
+        <li><strong>Authorise.</strong> Complete the captcha if Discord asks for one.</li>
+        <li><strong>Run the setup command.</strong> Most bots need one command, such as <code>/setup</code> or <code>/mod setup</code>, before they do anything useful.</li>
+      </ol>
+
+      <figure>
+        <img src="../assets/img/add-app-button.png" alt="The Add App button on Cat Bot's Discord profile" width="300" height="225" loading="lazy" decoding="async">
+        <figcaption>The Add App button on a bot's profile. Screenshot from the <a href="https://catbot.wiki/cat-bot" rel="noopener">Cat Bot Wiki</a>.</figcaption>
+      </figure>
+
+      <h2 id="permissions">Which permissions to grant</h2>
+      <p>The permission list looks scarier than it is. For most bots, this is the whole story:</p>
+      <table>
+        <caption>Common bot permissions and what they allow</caption>
+        <thead>
+          <tr><th scope="col">Permission</th><th scope="col">What it allows</th><th scope="col">Who needs it</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>View Channels</td><td>See the channel at all</td><td>Every bot</td></tr>
+          <tr><td>Send Messages</td><td>Post in the channel</td><td>Every bot</td></tr>
+          <tr><td>Embed Links</td><td>Send rich cards and images</td><td>Almost every bot</td></tr>
+          <tr><td>Read Message History</td><td>Read messages sent before it started</td><td>Games, moderation, search</td></tr>
+          <tr><td>Manage Messages</td><td>Delete other people's messages</td><td>Moderation only</td></tr>
+          <tr><td>Manage Roles</td><td>Assign roles below its own role</td><td>Leveling, reaction roles</td></tr>
+          <tr><td>Administrator</td><td>Everything, including channel and role changes</td><td>Almost nobody</td></tr>
+        </tbody>
+      </table>
+      <p>If a bot needs more than this, its documentation should explain why. Grant the minimum, and check again in a month whether it still needs everything.</p>
+
+      <h2 id="after">After it joins</h2>
+      <p>The bot appears in your member list with a BOT tag and usually posts a welcome message. Then:</p>
+      <ul>
+        <li>Run its setup command in the channel where it should work. For a game bot, that is the channel you want it to post in.</li>
+        <li>Check its role position. A role management bot cannot touch roles above its own.</li>
+        <li>Restrict it to the channels it needs. A cat-collecting bot does not need to see your staff channel.</li>
+        <li>Create a dedicated channel if the bot is noisy. Games and feeds push conversation out of the way.</li>
+      </ul>
+      <p>For Cat Bot specifically, run <code>/mod setup</code> in the channel where cats should spawn. It needs to read and send messages there and nothing else.</p>
+
+      <h2 id="troubleshooting">When it will not join</h2>
+      <ul>
+        <li><strong>&ldquo;You do not have permission to add this bot.&rdquo;</strong> You lack Manage Server, or the server requires 2FA and yours is off.</li>
+        <li><strong>Your server is not in the dropdown.</strong> Same cause. Check both.</li>
+        <li><strong>&ldquo;Invalid OAuth2 URL&rdquo; or the page 404s.</strong> The link is old or malformed. Use the listing's current invite button instead.</li>
+        <li><strong>It joined but ignores every command.</strong> Run the setup command, and check that it can see the channel. Slash commands also need the application to have the <code>applications.commands</code> scope, which the official invite link includes automatically.</li>
+        <li><strong>It shows as offline.</strong> That is the bot's hosting, not your server. Check its status page or support server.</li>
+        <li><strong>It joined twice.</strong> You probably invited two different applications with the same name. Check the member list and remove the one you did not mean to add.</li>
+      </ul>
+
+      <h2 id="removing">Removing a bot safely</h2>
+      <p>Open Server Settings &rarr; Integrations, find the bot, and remove it. Kicking it from the member list does the same thing. Before you do:</p>
+      <ul>
+        <li>Export anything you care about, such as a leaderboard or ticket history. Some bots delete data on removal, some keep it; their docs say which.</li>
+        <li>Tell your members, especially if the bot held roles. Removing a leveling bot can strand people without their earned roles.</li>
+        <li>Check no other bot depended on it, for example a logging bot posting into a channel the removed bot managed.</li>
+      </ul>
+
+      <div class="cta">
+        <h2>Want to try one now?</h2>
+        <p>Cat Bot is free, needs only basic channel permissions, and takes one command to set up. A cat appears every few minutes; the first person to type &ldquo;cat&rdquo; catches it.</p>
+        <p><a class="button" href="https://top.gg/bot/966695034340663367" rel="noopener">Add Cat Bot to your server</a></p>
+      </div>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>Why can't I add a bot to a Discord server?</h3>
+        <p>The most common causes are missing Manage Server permission, two-factor authentication being required on the server while your account has none enabled, or an invite link that has expired. Check that you have Manage Server, turn on 2FA for your Discord account, and use a fresh invite link from the bot's official listing.</p>
+
+        <h3>Does a Discord bot need administrator permission?</h3>
+        <p>Almost never. Administrator gives a bot every permission at once, including the ability to delete channels and roles. Most bots work with a short list such as Send Messages, Embed Links, Read Message History, and Manage Messages. Grant those and nothing more.</p>
+
+        <h3>How do I remove a bot from my server?</h3>
+        <p>Open Server Settings, go to Integrations, find the bot in the list, and choose Remove or Kick. You can also right-click the bot in the member list and kick it. Removing it deletes its data only if the bot chooses to; many keep their stored data for a while.</p>
+
+        <h3>Can I add a bot to a server I do not own?</h3>
+        <p>Only if you have the Manage Server permission on that server, or the owner gives it to you. Discord will not let an ordinary member add applications, by design.</p>
+      </div>
+
+      <aside class="cta">
+        <h2>Keep reading</h2>
+        <ul>
+          <li><a href="../what-are-discord-bots/">What are Discord bots?</a></li>
+          <li><a href="../which-discord-bots-should-you-have/">Which bots should you have in your server?</a></li>
+          <li><a href="../how-to-make-your-discord-server-more-active/">How to make your Discord server more active</a></li>
+        </ul>
+      </aside>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Cat Bot Blog</strong> &mdash; guides for running a livelier Discord community.</p>
+      <p><a href="https://catbot.wiki/">Documentation</a> &middot; <a href="https://top.gg/bot/966695034340663367" rel="noopener">Invite Cat Bot</a></p>
+    </div>
+  </footer>
+</body>
+</html>

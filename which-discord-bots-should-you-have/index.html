@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Which Discord Bots Should You Have? (2026 Guide)</title>
+  <meta name="description" content="A practical bot stack for a Discord server: moderation, tickets, leveling, games, and utility, with one or two solid options per job and what to avoid.">
+  <link rel="canonical" href="https://blog.catbot.wiki/which-discord-bots-should-you-have/">
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="theme-color" content="#b8460f">
+  <link rel="icon" href="../assets/img/catbot-icon.png" type="image/png">
+  <link rel="stylesheet" href="../assets/css/style.css">
+
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Cat Bot Blog">
+  <meta property="og:title" content="Which Discord Bots Should You Have? (2026 Guide)">
+  <meta property="og:description" content="Moderation, tickets, leveling, games, and utility: one solid option per job, and how many bots is too many.">
+  <meta property="og:url" content="https://blog.catbot.wiki/which-discord-bots-should-you-have/">
+  <meta property="og:image" content="https://blog.catbot.wiki/assets/img/catbot-icon.png">
+  <meta property="og:image:alt" content="Cat Bot logo">
+  <meta property="article:published_time" content="2026-12-07">
+  <meta property="article:modified_time" content="2026-12-07">
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Which Discord Bots Should You Have? (2026 Guide)">
+  <meta name="twitter:description" content="One bot per job, no more: moderation, tickets, leveling, games, utility.">
+  <meta name="twitter:image" content="https://blog.catbot.wiki/assets/img/catbot-icon.png">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@graph": [
+      {
+        "@type": "Article",
+        "@id": "https://blog.catbot.wiki/which-discord-bots-should-you-have/#article",
+        "headline": "Which Discord Bots Should You Have? (2026 Guide)",
+        "description": "A practical bot stack for a Discord server: moderation, tickets, leveling, games, and utility, with one or two solid options per job.",
+        "datePublished": "2026-12-07",
+        "dateModified": "2026-12-07",
+        "inLanguage": "en",
+        "image": "https://blog.catbot.wiki/assets/img/catbot-icon.png",
+        "author": { "@type": "Person", "name": "Lia Milenakos", "url": "https://catbot.wiki/" },
+        "publisher": { "@type": "Organization", "name": "Cat Bot Blog", "url": "https://blog.catbot.wiki/" },
+        "mainEntityOfPage": "https://blog.catbot.wiki/which-discord-bots-should-you-have/",
+        "about": [ { "@type": "Thing", "name": "Discord" } ]
+      },
+      {
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://blog.catbot.wiki/" },
+          { "@type": "ListItem", "position": 2, "name": "Which Discord Bots Should You Have?", "item": "https://blog.catbot.wiki/which-discord-bots-should-you-have/" }
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "How many bots should a Discord server have?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Three to five covers almost everything: one moderation bot, one ticket or utility bot, one leveling bot if you want progression, and one game. More than that usually means overlapping features, more permissions to audit, and more noise." }
+          },
+          {
+            "@type": "Question",
+            "name": "Do Discord bots slow down a server?",
+            "acceptedAnswer": { "@type": "Answer", "text": "Rarely in a way members can feel. Bots run on their own hosting, and Discord handles the messages. Problems usually come from a bot that posts too often, not from CPU load: a feed or game that floods a channel hurts more than the bot's processing." }
+          },
+          {
+            "@type": "Question",
+            "name": "Are free Discord bots good enough?",
+            "acceptedAnswer": { "@type": "Answer", "text": "For most servers, yes. Free tiers of established bots include moderation, tickets, leveling, and games. Paid plans usually add capacity, custom branding, or analytics, which matter mostly to larger communities." }
+          }
+        ]
+      }
+    ]
+  }
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="../">
+        <img src="../assets/img/catbot-icon.png" alt="" width="32" height="32">
+        Cat Bot Blog
+      </a>
+      <nav class="site-nav" aria-label="Main">
+        <a href="../">Articles</a>
+        <a href="https://catbot.wiki/" rel="noopener">Wiki</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main" class="wrap">
+    <nav class="breadcrumbs" aria-label="Breadcrumb">
+      <ol>
+        <li><a href="../">Home</a></li>
+        <li aria-current="page">Which bots to have</li>
+      </ol>
+    </nav>
+
+    <article>
+      <header>
+        <h1>Which Discord Bots Should You Have?</h1>
+        <p class="lede">A server needs far fewer bots than the directories suggest. The useful question is not &ldquo;which bot is best&rdquo; but &ldquo;which job needs doing&rdquo;. Here is a stack that covers the jobs, with one or two known options for each.</p>
+        <div class="byline">
+          <span>By <a href="https://catbot.wiki/" rel="noopener">Lia Milenakos</a></span>
+          <time datetime="2026-12-07">Published December 7, 2026</time>
+          <span>7 minute read</span>
+        </div>
+      </header>
+
+      <nav class="toc" aria-label="On this page">
+        <p>On this page</p>
+        <ol>
+          <li><a href="#short-answer">The short answer</a></li>
+          <li><a href="#moderation">Moderation</a></li>
+          <li><a href="#tickets">Tickets and applications</a></li>
+          <li><a href="#leveling">Leveling</a></li>
+          <li><a href="#games">Games</a></li>
+          <li><a href="#utility">Utility</a></li>
+          <li><a href="#stack">A sensible starter stack</a></li>
+          <li><a href="#overlap">Overlap and permissions</a></li>
+          <li><a href="#faq">Frequently asked questions</a></li>
+        </ol>
+      </nav>
+
+      <h2 id="short-answer">The short answer</h2>
+      <p>Start with three: one moderation bot, one utility or ticket bot, and one thing that makes people want to come back. Add a leveling bot if progression fits your community, and stop there unless a real gap appears.</p>
+      <p>The order matters. Moderation protects the server, tickets stop staff DMs from becoming the support desk, and a game gives quiet members a low-effort way to participate. Everything else is optional.</p>
+
+      <h2 id="moderation">Moderation</h2>
+      <p>This is the one bot you should not skip once your server has more than a handful of strangers.</p>
+      <ul>
+        <li><strong><a href="https://carl.gg/" rel="noopener">Carl-bot</a></strong> is built around automod, logging, reaction roles, and welcome messages, with a dashboard for configuration. It is a common default because it does several jobs without being flashy.</li>
+        <li><strong><a href="https://dyno.gg/" rel="noopener">Dyno</a></strong> covers classic moderation: automod filters, warnings, mutes and timeouts, welcome messages, and logging. It has been around long enough that most guides and templates assume it.</li>
+      </ul>
+      <p>Pick one, not both. Two moderation bots will double-post every log entry and occasionally fight over the same message.</p>
+
+      <h2 id="tickets">Tickets and applications</h2>
+      <p>The moment members start DMing staff for help, you need a ticket system. It keeps requests in one place, gives you a transcript, and stops one moderator's inbox from becoming the queue.</p>
+      <ul>
+        <li><strong><a href="https://top.gg/bot/718493970652594217" rel="noopener">Tickety</a></strong> handles support tickets and verification, with a quick setup command and a web dashboard.</li>
+        <li><strong><a href="https://appy.bot/" rel="noopener">Appy</a></strong> is a form and application bot, useful for staff applications, event sign-ups, and anything that needs structured answers rather than a conversation.</li>
+      </ul>
+      <p>They solve different problems: Tickety for &ldquo;I need help now&rdquo;, Appy for &ldquo;apply for this role&rdquo;.</p>
+
+      <h2 id="leveling">Leveling</h2>
+      <p>XP and role rewards give quiet members a visible reason to keep showing up, as long as the rewards are cosmetic and the main channels stay open.</p>
+      <ul>
+        <li><strong><a href="https://arcane.bot/" rel="noopener">Arcane</a></strong> focuses on leveling: XP for messages and voice, role rewards at milestones, and leaderboards.</li>
+        <li><strong><a href="https://mee6.xyz/" rel="noopener">MEE6</a></strong> bundles leveling with automod, welcome messages, and custom commands. Convenient if you want one bot for several small jobs, though its free tier is limited.</li>
+      </ul>
+      <p>Whichever you use, choose a message cooldown so people cannot farm XP by spamming, and make sure the top role sits below the bot's role or the rewards will never apply.</p>
+
+      <h2 id="games">Games</h2>
+      <p>This is the category that decides whether your server has a daily pulse. The right pick depends on whether you want a fast reaction game or a slow management one.</p>
+      <ul>
+        <li><strong><a href="https://top.gg/bot/966695034340663367" rel="noopener">Cat Bot</a></strong> is a spawn-based collecting game: a cat appears every few minutes and the first person to type &ldquo;cat&rdquo; catches it. Free, one command to set up, and it works with almost no attention from moderators.</li>
+        <li><strong><a href="https://top.gg/bot/270904126974590976" rel="noopener">Dank Memer</a></strong> is an economy and chaos bot: grinding, gambling, fishing, collecting, and fighting, with a much louder tone.</li>
+      </ul>
+      <p>Both give people a reason to open the server, but they attract different crowds. A cozy community will bounce off Dank Memer's noise; a meme server may find Cat Bot too gentle.</p>
+
+      <h2 id="utility">Utility</h2>
+      <p>Small jobs that are easy to forget until they annoy you:</p>
+      <ul>
+        <li><strong>Reaction roles</strong> so people can opt into ping roles without asking staff. Carl-bot handles this.</li>
+        <li><strong>Feeds</strong> for announcements, YouTube, or RSS. Webhooks do this without adding another member; many feed services can post straight into a channel.</li>
+        <li><strong>Reminders and scheduled posts</strong> for events, so nobody has to be awake at the right time.</li>
+        <li><strong>Invite tracking</strong> if you run a partner or referral program.</li>
+      </ul>
+
+      <h2 id="stack">A sensible starter stack</h2>
+      <table>
+        <caption>A four-bot stack that covers the basics</caption>
+        <thead>
+          <tr><th scope="col">Job</th><th scope="col">Pick</th><th scope="col">Why</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Moderation</td><td>Carl-bot or Dyno</td><td>Automod, logs, warnings in one place</td></tr>
+          <tr><td>Tickets</td><td>Tickety</td><td>Keeps support out of DMs</td></tr>
+          <tr><td>Leveling</td><td>Arcane</td><td>Cosmetic progression without a bundle</td></tr>
+          <tr><td>Games</td><td>Cat Bot</td><td>A daily one-word ritual that starts conversations</td></tr>
+        </tbody>
+      </table>
+      <p>That is four bots for a server of almost any size. Add Appy when you start recruiting staff, and a feed webhook when you have announcements worth syndicating.</p>
+
+      <h2 id="overlap">Overlap and permissions</h2>
+      <p>Every bot you add is another program with access to your server, so the audit is part of choosing:</p>
+      <ul>
+        <li><strong>One bot per job.</strong> Two welcome bots mean two greetings; two automods mean unpredictable deletions.</li>
+        <li><strong>Narrow permissions.</strong> A game needs to read and send in one channel. It does not need Manage Server, and it certainly does not need Administrator.</li>
+        <li><strong>Channel scoping.</strong> Restrict noisy bots to their own channels so they cannot bury conversation.</li>
+        <li><strong>Quarterly cleanup.</strong> Remove anything nobody has used in a month. Unused bots with old permissions are the most common security mistake on Discord.</li>
+      </ul>
+
+      <div class="cta">
+        <h2>One bot, one job, done</h2>
+        <p>Cat Bot covers the games slot: a cat every few minutes, 22 types to collect, leaderboards, trading, and achievements. Free, and it takes one command.</p>
+        <p><a class="button" href="https://top.gg/bot/966695034340663367" rel="noopener">Add Cat Bot to your server</a></p>
+      </div>
+
+      <h2 id="faq">Frequently asked questions</h2>
+      <div class="faq">
+        <h3>How many bots should a Discord server have?</h3>
+        <p>Three to five covers almost everything: one moderation bot, one ticket or utility bot, one leveling bot if you want progression, and one game. More than that usually means overlapping features, more permissions to audit, and more noise.</p>
+
+        <h3>Do Discord bots slow down a server?</h3>
+        <p>Rarely in a way members can feel. Bots run on their own hosting, and Discord handles the messages. Problems usually come from a bot that posts too often, not from CPU load: a feed or game that floods a channel hurts more than the bot's processing.</p>
+
+        <h3>Are free Discord bots good enough?</h3>
+        <p>For most servers, yes. Free tiers of established bots include moderation, tickets, leveling, and games. Paid plans usually add capacity, custom branding, or analytics, which matter mostly to larger communities.</p>
+      </div>
+
+      <aside class="cta">
+        <h2>Keep reading</h2>
+        <ul>
+          <li><a href="../how-to-invite-a-discord-bot/">How to invite a Discord bot</a></li>
+          <li><a href="../what-are-discord-bots/">What are Discord bots?</a></li>
+          <li><a href="../cute-discord-bots/">Cute Discord bots</a></li>
+        </ul>
+      </aside>
+    </article>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <p><strong>Cat Bot Blog</strong> &mdash; guides for running a livelier Discord community.</p>
+      <p><a href="https://catbot.wiki/">Documentation</a> &middot; <a href="https://top.gg/bot/966695034340663367" rel="noopener">Invite Cat Bot</a></p>
+    </div>
+  </footer>
+</body>
+</html>
