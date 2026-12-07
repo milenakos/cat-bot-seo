@@ -2,7 +2,7 @@
 
 Static article site for Cat Bot (Discord). Plain HTML, no build step, no JavaScript.
 
-Live URL: <https://milenakos.github.io/cat-bot-seo/>
+Site URL once GitHub Pages is enabled: <https://milenakos.github.io/cat-bot-seo/>
 
 ## Structure
 
@@ -58,6 +58,7 @@ grep -rl 'milenakos.github.io/cat-bot-seo' . | xargs sed -i 's|https://milenakos
 
 ## Publishing
 
-GitHub Pages must be enabled for the repository: **Settings → Pages → Source:
+The repository must be public (or on a plan that serves Pages from private
+repositories). Then GitHub Pages must be enabled for the repository: **Settings → Pages → Source:
 Deploy from a branch → `main` / root**. Every push to `main` then publishes
 within a minute.
